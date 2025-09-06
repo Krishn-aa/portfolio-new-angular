@@ -1,0 +1,33 @@
+<section class="projects">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Projects</h2>
+            <p class="section-subtitle">Showcase of my development work and contributions</p>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card" *ngFor="let project of projects">
+                <div class="project-header">
+                    <h3>{{project.title}}</h3>
+                    <div class="project-links">
+                        <a [href]="project.links.github" target="_blank" rel="noopener noreferrer"
+                            title="View Source Code">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a [href]="project.links.demo" target="_blank" rel="noopener noreferrer" title="Live Demo">
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <p>{{project.description}}</p>
+
+                <div class="project-tech">
+                    <span class="tech-tag" *ngFor="let tech of project.technologies">
+                        {{tech}}
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

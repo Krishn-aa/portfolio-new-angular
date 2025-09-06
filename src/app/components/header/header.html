@@ -1,0 +1,26 @@
+<nav class="navbar" [class.scrolled]="isScrolled">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <a href="#home">{{personalInfo.name.split(' ')[0]}}<span class="accent">{{personalInfo.name.split(' ')[1]}}</span></a>
+        </div>
+
+        <ul class="nav-menu" [class.active]="mobileMenuOpen">
+          <li *ngFor="let item of navigation">
+            <a href="{{item.href}}" 
+               class="nav-link" 
+               (click)="smoothScroll($event, item.href)"
+               [class.active]="activeSection === item.href.substring(1)">
+              {{item.label}}
+            </a>
+          </li>
+        </ul>
+
+        <div class="hamburger" 
+             [class.active]="mobileMenuOpen" 
+             (click)="toggleMobileMenu()">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>

@@ -1,0 +1,43 @@
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-text">
+     
+        <span class="hero-title">Hi, I'm </span>
+        <span class="gradient-text name-title">{{personalInfo.name}}</span>
+      
+      <h2 class="hero-subtitle">{{personalInfo.subtitle}}</h2>
+      <p class="hero-description">{{personalInfo.tagline}}</p>
+
+      <div class="hero-buttons">
+        <a href="#contact" class="btn btn--primary" (click)="smoothScroll($event, '#contact')">
+          <i class="fas fa-envelope"></i> Get In Touch
+        </a>
+        <a href="#about" class="btn btn--outline" (click)="smoothScroll($event, '#about')">
+          <i class="fas fa-user"></i> About Me
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="avatar">
+        <div class="avatar-placeholder">{{personalInfo.avatar}}</div>
+      </div>
+      <h3>{{personalInfo.name}}</h3>
+      <p>{{personalInfo.description}}</p>
+
+      <div class="social-links">
+        <a *ngFor="let social of socialLinks" [href]="social.url" target="_blank" rel="noopener noreferrer"
+          [title]="social.name">
+          <i [class]="social.icon"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="stat-item" *ngFor="let stat of stats">
+      <span class="stat-number">{{stat.number}}{{stat.suffix}}</span>
+      <span class="stat-label">{{stat.label}}</span>
+    </div>
+  </div>
+</section>

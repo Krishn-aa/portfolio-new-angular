@@ -1,0 +1,47 @@
+<section class="about">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">About Me</h2>
+            <p class="section-subtitle">{{personalInfo.description}}</p>
+        </div>
+
+        <div class="about-content">
+            <div class="about-text">
+                <p>{{aboutInfo.description}}</p>
+                <p>{{aboutInfo.journey}}</p>
+                <p>{{aboutInfo.interests}}</p>
+
+                <div class="coding-profiles">
+                    <h4>Find me on coding platforms:</h4>
+                    <div class="profile-links">
+                        <a *ngFor="let profile of aboutInfo.codingProfiles" [href]="profile.url" target="_blank"
+                            rel="noopener noreferrer" class="profile-link">
+                            <i [class]="profile.icon"></i>
+                            <span>{{profile.name}}: {{profile.username}}</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-info">
+                <div class="info-card">
+                    <h4><i class="fas fa-graduation-cap"></i> Education</h4>
+                    <p><strong>{{aboutInfo.education.degree}}</strong></p>
+                    <p>{{aboutInfo.education.institution}}</p>
+                    <p>{{aboutInfo.education.duration}}</p>
+                </div>
+
+                <div class="info-card">
+                    <h4><i class="fas fa-map-marker-alt"></i> Location</h4>
+                    <p>{{personalInfo.location}}</p>
+                </div>
+
+                <div class="info-card">
+                    <h4><i class="fas fa-envelope"></i> Contact</h4>
+                    <p>{{personalInfo.email}}</p>
+                    <p>{{personalInfo.phone}}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

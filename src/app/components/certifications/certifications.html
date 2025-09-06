@@ -1,0 +1,16 @@
+<section class="certifications">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Certifications</h2>
+            <p class="section-subtitle">Professional certifications and recognitions</p>
+        </div>
+
+        <div class="certifications-grid">
+            <div class="cert-card" *ngFor="let cert of certifications">
+                <i [class]="cert.icon"></i>
+                <h4>{{cert.title}}</h4>
+                <p>{{cert.issuer}}</p>
+            </div>
+        </div>
+    </div>
+</section>

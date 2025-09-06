@@ -1,0 +1,21 @@
+<section class="experience">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Experience</h2>
+            <p class="section-subtitle">My professional journey and key contributions</p>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item" *ngFor="let exp of experience; let i = index"
+                [class.current]="exp.type === 'current'">
+                <div class="timeline-date">{{exp.duration}}</div>
+                <div class="timeline-content">
+                    <h3>{{exp.title}}</h3>
+                    <h4>{{exp.company}}</h4>
+                    <p class="location">{{exp.location}}</p>
+                    <p>{{exp.description}}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
